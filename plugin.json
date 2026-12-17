@@ -1,0 +1,16 @@
+{
+  "name": "Ally X20 RGB Control",
+  "author": "Matej Bludsky and contributors",
+  "flags": [],
+  "api_version": 1,
+  "publish": {
+    "tags": [
+      "rgb",
+      "lighting",
+      "asus",
+      "rog",
+      "ally"
+    ],
+    "description": "Smooth LampArray RGB effects and controls for the ASUS ROG Xbox Ally X RC74XA."
+  }
+}

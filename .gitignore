@@ -1,0 +1,7 @@
+node_modules/
+dist/
+package/
+*.zip
+__pycache__/
+*.py[cod]
+.pytest_cache/

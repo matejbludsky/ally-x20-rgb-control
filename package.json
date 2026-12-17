@@ -1,0 +1,36 @@
+{
+  "name": "ally-x20-rgb-control",
+  "version": "3.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Decky Loader RGB lighting control for ASUS ROG Xbox Ally X RC74XA",
+  "license": "MIT",
+  "scripts": {
+    "build": "sh -c 'rollup -c && test -f dist/index.js'",
+    "package": "bash scripts/package.sh",
+    "watch": "rollup -c -w",
+    "lint": "eslint src --max-warnings=0",
+    "typecheck": "tsc --noEmit",
+    "test": "python3 -m unittest discover -s tests -v"
+  },
+  "dependencies": {
+    "@decky/api": "^1.2.0",
+    "@decky/ui": "^5.0.4",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@decky/rollup": "^1.0.1",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@typescript-eslint/eslint-plugin": "^8.18.0",
+    "@typescript-eslint/parser": "^8.18.0",
+    "eslint": "^8.57.1",
+    "eslint-config-prettier": "^9.1.0",
+    "rollup": "^4.28.1",
+    "typescript": "^5.7.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
